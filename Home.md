@@ -17,63 +17,63 @@ We are using the PHP framework and comparing with Zend, CakePHP and CodeIgniter.
 
 Most of the work for this project was finished in sprint 2. Based on the requirement, this is a basic version, and we can still continue to develop this project. Currently, the main function was shown as pages below with screenshot.
 
-**Logon**
+**Logon:**
 
-This is related to the function of authentication, which allows administrator to use this system, in this way to protect the business secret.
+This is related to the function of authentication, which allows the administrator to use this system, in this way to protect the business secret.
 
 ![Logon](https://github.com/longkim/PHP/blob/master/pic/Logon%20Page.png?raw=true)
 
 
-**Welcome Page**
+**Welcome Page:**
 
 This is the main menu page for this system, which allows the user to get in each function easily with the function title above the page.
 
 ![Welcome Pgae](https://github.com/longkim/PHP/blob/master/pic/Welcome%20Page.png?raw=true)
 
 
-**Sales Page**
+**Sales Page:**
 
-This is the page for shown all sales information in tables. The table information includes the details such as sale & products ID, name, gender, address, total amount, balance, shipping & payment status, and date. This will offer user an overview of all types of information.
+This is the page for shown all sales information in tables. The table information includes the details such as sale & products ID, name, gender, address, total amount, balance, shipping & payment status, and date. This will offer the user an overview of all types of information.
 
 ![Sales Page](https://github.com/longkim/PHP/blob/master/pic/Sales%20Page.png?raw=true)
 
 
-**User Table**
+**User Table:**
 
 This is the inside structure of user information in SQL which related to the authentication function. In this stage of version, we only offer administrator offer user information with SQL mode by type in by hand, no UI page for this. This is for the security reason, but we can add this in the future if needed.
 
 ![User Table](https://github.com/longkim/PHP/blob/master/pic/User%20Table.png?raw=true)
 
 
-**Product Table**
+**Product Table:**
 
 This is the structure of product table in SQL. Include the product name, description, product type, quantity, and status. These are all basic information of a product for our user.
 
 ![Product Table](https://github.com/longkim/PHP/blob/master/pic/Product%20Table.png?raw=true)
 
 
-**Sales Table**
+**Sales Table:**
 
 This is the structure of sales table in SQL. Include sales & product ID, customer name, gender, address, amount, balance, shipping & payment status, and date.
 
 ![Sales Table](https://github.com/longkim/PHP/blob/master/pic/Sales%20Table.png?raw=true)
 
 
-**Report Page**
+**Report Page:**
 
 As the requirement from product owner, we need a graphic report chart. So we offer a report page to show the sales analysis with the percentage  in pie chart.
 
 ![Report page](https://github.com/longkim/PHP/blob/master/pic/Report%20Page.png?raw=true)
 
 
-**CSV file**
+**CSV file:**
 
-The requirement shows we need a CSV file readable access in excel. So we develop a function to export the data into execl file. The file inside structure shows as below.
+The requirement shows we need a CSV file readable access in excel. So we develop a function to export the data into excel file. The file inside structure shows as below.
 
 ![CSV file](https://github.com/longkim/PHP/blob/master/pic/CSV%20file.png?raw=true)
 
 
-**Backup Page**
+**Backup Page:**
 
 This function was not in the requirement, but our team decided to develop it because this a basic redundancy for each system dealing with data. This offers a more reliability for this sales system. The backup page shows as below.
 
