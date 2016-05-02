@@ -14,8 +14,18 @@ We are using the PHP framework and comparing with Zend, CakePHP and CodeIgniter.
 
 **Development Process**
 **Sprint2**
-Most of the work for this project was finished in sprint 2. Based on the requirement, this is a basic version, and we can still continue to develop this project. Currently, the main function was shown as below with screenshot.
+Most of the work for this project was finished in sprint 2. Based on the requirement, this is a basic version, and we can still continue to develop this project. Currently, the main function was shown as pages below with screenshot.
 
 **Logon**
-**Logon**
+This is related to the function of authentication, which allow administrator to use this system, in this way to protect the business secret.
+![Logon](https://github.com/longkim/PHP/blob/master/pic/Logon%20Page.png?raw=true)
+**Welcome Page**
+**Products Page**
+**Sales Page**
+**User Table**
+**Product Table**
+**Sales Table**
+**Report Page**
+**CSV file**
+**Backup Page**
 
