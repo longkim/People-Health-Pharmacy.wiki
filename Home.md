@@ -23,11 +23,13 @@ This is related to the function of authentication, which allows administrator to
 
 ![Logon](https://github.com/longkim/PHP/blob/master/pic/Logon%20Page.png?raw=true)
 
+
 **Welcome Page**
 
 This is the main menu page for this system, which allows the user to get in each function easily with the function title above the page.
 
 ![Welcome Pgae](https://github.com/longkim/PHP/blob/master/pic/Welcome%20Page.png?raw=true)
+
 
 **Sales Page**
 
@@ -35,11 +37,13 @@ This is the page for shown all sales information in tables. The table informatio
 
 ![Sales Page](https://github.com/longkim/PHP/blob/master/pic/Sales%20Page.png?raw=true)
 
+
 **User Table**
 
 This is the inside structure of user information in SQL which related to the authentication function. In this stage of version, we only offer administrator offer user information with SQL mode by type in by hand, no UI page for this. This is for the security reason, but we can add this in the future if needed.
 
 ![User Table](https://github.com/longkim/PHP/blob/master/pic/User%20Table.png?raw=true)
+
 
 **Product Table**
 
@@ -47,11 +51,13 @@ This is the structure of product table in SQL. Include the product name, descrip
 
 ![Product Table](https://github.com/longkim/PHP/blob/master/pic/Product%20Table.png?raw=true)
 
+
 **Sales Table**
 
 This is the structure of sales table in SQL. Include sales & product ID, customer name, gender, address, amount, balance, shipping & payment status, and date.
 
 ![Sales Table](https://github.com/longkim/PHP/blob/master/pic/Sales%20Table.png?raw=true)
+
 
 **Report Page**
 
@@ -59,11 +65,13 @@ As the requirement from product owner, we need a graphic report chart. So we off
 
 ![Report page](https://github.com/longkim/PHP/blob/master/pic/Report%20Page.png?raw=true)
 
+
 **CSV file**
 
 The requirement shows we need a CSV file readable access in excel. So we develop a function to export the data into execl file. The file inside structure shows as below.
 
 ![CSV file](https://github.com/longkim/PHP/blob/master/pic/CSV%20file.png?raw=true)
+
 
 **Backup Page**
 
